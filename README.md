@@ -1,2 +1,2 @@
 # FONDOK-DZ
-Hotel Reservation and Management Platform for Algeria : HTML, CSS 
+Hotel Comparison, Reservation and Management Platform for Algeria : HTML, CSS 
